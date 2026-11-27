@@ -2,7 +2,7 @@
 
 ---
 
-🌌 Vnto777 – Arch Linux Minimal + Hyprland Desktop
+Arch Linux Minimal + Hyprland Desktop
 
 Screenshots :
 
@@ -17,64 +17,26 @@ Screenshots :
 <img width="1920" height="1080" alt="screenshot" src="https://github.com/user-attachments/assets/57ce94f8-2356-425e-bdc4-b2815087a05e" />
 
 
----
+# Dotfiles
 
-🛠 Requirements
+Personal configuration files for my development environment and system setup.
 
-Tofi – Application launcher
+## Overview
 
-Pywal – Color scheme generator
+This repository stores my configuration files (*dotfiles*) to quickly reproduce a consistent working environment on a new machine.
 
-Waybar – Taskbar
+* **Shell:** Zsh / Bash (`~/.zshrc`, `~/.bashrc`, `~/.aliases`)
+* **Editor:** Neovim / Vim (`~/.config/nvim`, `~/.vimrc`)
+* **Git:** (`~/.gitconfig`, `~/.gitignore_global`)
+* **Terminal / Multiplexer:** (`~/.config/alacritty`, `~/.tmux.conf`)
 
-CopyQ – Clipboard manager
+## Installation
 
-Mirage – Screenshot tool
+### 1. Clone the repository
 
-LazyVim – Text editor
-
-WhiteSur-gtk-theme – GTK theme
-
-
-
----
-
-📥 Installation
-
-1. Cloner le dépôt :
-
-
-
-git clone https://github.com/vnto777/dotfiles.git
-cd dotfiles
-
-2. Lister les fichiers cachés :
-
-
-
-ls -a  # Pour voir les fichiers cachés
-
-3. Copier les configurations :
-
-
-
-cd .config
-sudo cp fastfetch hypr kitty tofi wal waybar ~/.config
-
-4. Installer le script du wallpaper Tofi :
-
-
-
-cd ..
-sudo cp tofi-wallpaper ~/.local/bin/
-
-5. Copier les wallpapers :
-
-
-
-cd
-cp -r $HOME/dotfiles/Wallpaper $HOME
-
+```bash
+git clone [https://github.com/antdcl/dotfiles.git](https://github.com/antdcl/dotfiles.git) ~/dotfiles
+cd ~/dotfiles
 
 ---
 
